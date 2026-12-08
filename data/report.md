@@ -1,9 +1,9 @@
-# Mesin scalp 2026-12-08T00:42:44.520Z
+# Mesin scalp 2026-12-08T11:20:24.802Z
 
-Rezim BTC: LIAR (spread 0.96%, range24 6.1%, ATR1h 1.44%)
+Rezim BTC: TREN_NAIK (spread 0.80%, range24 4.6%, ATR1h 1.06%)
 Trade selesai: 5 (TP 1 / SL 4); R/trade bersih -0.639
-Terbuka: 0; kandidat siklus ini: 0; ditambahkan: 0
+Terbuka: 1; kandidat siklus ini: 1; ditambahkan: 1
 Hash kode: core b52ddb136095 · sim 1e64b101e291 · config 3f45f6efb858
 
 ## Log
-- tidak ada kejadian
+- SINYAL ZEC LONG pullback entry 764.38 SL 754.553 TP 782.069 (1.286%)
