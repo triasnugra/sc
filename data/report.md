@@ -1,10 +1,10 @@
-# Mesin scalp 2026-12-09T07:12:11.638Z
+# Mesin scalp 2026-12-09T22:31:12.979Z
 
-Rezim BTC: TREN_NAIK (spread 0.61%, range24 4.2%, ATR1h 0.99%)
-Trade selesai: 6 (TP 1 / SL 5); R/trade bersih -0.725
-Terbuka: 2; kandidat siklus ini: 2; ditambahkan: 2
+Rezim BTC: LIAR (spread 2.16%, range24 8.5%, ATR1h 1.66%)
+Trade selesai: 8 (TP 1 / SL 6); R/trade bersih -0.616
+Terbuka: 0; kandidat siklus ini: 0; ditambahkan: 0
 Hash kode: core b52ddb136095 · sim 1e64b101e291 · config 3f45f6efb858
 
 ## Log
-- SINYAL SOXLB LONG sweep entry 30.75 SL 30.3808 TP 31.4146 (1.201%)
-- SINYAL INIT LONG sweep entry 0.13612 SL 0.134125 TP 0.139711 (1.465%)
+- SOXLB LONG: kedaluwarsa 0.73R
+- INIT LONG: SL -1.00R
