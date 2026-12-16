@@ -1,6 +1,6 @@
-# Mesin scalp 2026-12-16T11:53:27.521Z
+# Mesin scalp 2026-12-16T20:54:31.423Z
 
-Rezim BTC: LIAR (spread 1.61%, range24 6.3%, ATR1h 1.21%)
+Rezim BTC: LIAR (spread 2.01%, range24 7.0%, ATR1h 1.36%)
 Trade selesai: 8 (TP 1 / SL 6); R/trade bersih -0.616
 Terbuka: 0; kandidat siklus ini: 0; ditambahkan: 0
 Hash kode: core b52ddb136095 · sim 1e64b101e291 · config 3f45f6efb858
