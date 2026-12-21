@@ -1,6 +1,6 @@
-# Mesin scalp 2026-12-21T09:45:44.563Z
+# Mesin scalp 2026-12-21T19:42:53.778Z
 
-Rezim BTC: TREN_TURUN (spread 0.42%, range24 4.8%, ATR1h 0.99%)
+Rezim BTC: TREN_TURUN (spread 1.00%, range24 5.1%, ATR1h 0.83%)
 Trade selesai: 10 (TP 1 / SL 8); R/trade bersih -0.738
 Terbuka: 0; kandidat siklus ini: 0; ditambahkan: 0
 Hash kode: core b52ddb136095 · sim 1e64b101e291 · config 3f45f6efb858
