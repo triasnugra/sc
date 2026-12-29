@@ -1,9 +1,9 @@
-# Mesin scalp 2026-12-28T16:15:36.679Z
+# Mesin scalp 2026-12-29T00:43:35.170Z
 
-Rezim BTC: TREN_TURUN (spread 0.72%, range24 5.6%, ATR1h 0.80%)
+Rezim BTC: RANGE (spread 0.50%, range24 3.6%, ATR1h 0.71%)
 Trade selesai: 13 (TP 1 / SL 10); R/trade bersih -0.746
-Terbuka: 0; kandidat siklus ini: 0; ditambahkan: 0
+Terbuka: 1; kandidat siklus ini: 1; ditambahkan: 1
 Hash kode: core b52ddb136095 · sim 1e64b101e291 · config 3f45f6efb858
 
 ## Log
-- PEPE SHORT: kedaluwarsa 0.23R
+- SINYAL UNI SHORT sweep entry 4.592 SL 4.65548 TP 4.47774 (1.382%)
